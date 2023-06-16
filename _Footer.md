@@ -1,0 +1,1 @@
+![Planning stage](https://gyazo.com/6c84fffc51cacc5f7a42d7c9c3cd761c)
